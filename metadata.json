@@ -1,0 +1,6 @@
+{
+  "name": "Zesto - Modern Food Delivery Website",
+  "description": "A modern, responsive HTML5 and CSS3 food delivery platform inspired by Zomato, featuring curated categories, popular Indian and global dishes, featured restaurants, special offers, and customer reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

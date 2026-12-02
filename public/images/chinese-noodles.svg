@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF1E6"/>
+  <circle cx="200" cy="158" r="102" fill="#FFE2CC"/>
+  <!-- Steam wisps -->
+  <path d="M168 72c-8-14 8-24 0-38M202 66c-8-14 8-24 0-38M236 74c-8-14 8-24 0-38" stroke="#FF6B35" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <!-- Chopsticks -->
+  <path d="M238 42l88 52-4 7-90-49 6-10z" fill="#5C3A21"/>
+  <path d="M224 58l96 42-3 7-98-39 5-10z" fill="#7A4E2D"/>
+  <!-- Bowl -->
+  <path d="M96 146h208c-6 66-46 106-104 106S102 212 96 146z" fill="#1E1B18"/>
+  <path d="M148 248h104l-10 14H158l-10-14z" fill="#362F2A"/>
+  <ellipse cx="200" cy="146" rx="104" ry="26" fill="#2D2622"/>
+  <ellipse cx="200" cy="146" rx="92" ry="20" fill="#D95F02"/>
+  <!-- Noodles & Toppings -->
+  <path d="M126 142c18-16 42-18 62-4 18 12 42 12 62-2 12-8 24-6 30 4" stroke="#FDBA74" stroke-width="9" stroke-linecap="round"/>
+  <path d="M132 152c22-12 48-10 68 2 18 10 44 8 66-6" stroke="#FED7AA" stroke-width="7" stroke-linecap="round"/>
+  <path d="M144 134c20-12 44-10 62 0 18 10 38 8 54-2" stroke="#FB923C" stroke-width="6" stroke-linecap="round"/>
+  <!-- Dumpling & veggies -->
+  <ellipse cx="162" cy="134" rx="18" ry="11" fill="#FFF7ED" stroke="#E7C8A9" stroke-width="2"/>
+  <circle cx="222" cy="132" r="8" fill="#22C55E"/>
+  <circle cx="242" cy="142" r="7" fill="#16A34A"/>
+  <circle cx="192" cy="144" r="6" fill="#FACC15"/>
+</svg>
